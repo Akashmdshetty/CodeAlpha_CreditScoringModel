@@ -1,0 +1,32 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter & Pytest caches
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Large Datasets & Trained Binaries (keep .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+!models/model_metadata.json
+
+# Environment & Secrets
+.env
+secrets/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
